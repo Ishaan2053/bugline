@@ -1,2 +1,2 @@
 -r ../common/requirements.txt
-google-genai==2.34.0
+google-genai==3.6.1
